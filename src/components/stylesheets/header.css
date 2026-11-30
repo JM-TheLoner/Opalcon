@@ -8,6 +8,7 @@
   width: 100%;
   z-index: 9;
   position: fixed;
+  top: 0;
   backdrop-filter: blur(15px);
   display: flex;
   align-items: center;
@@ -223,6 +224,7 @@
     box-sizing: border-box; 
   }
   .smallTopbar{
+    top: 0;
     background:#FAFAFC;
     width:100vw;
     height: 50px;

@@ -96,7 +96,7 @@ const Header = () => {
 
                     <div className='getquote'>
                         <div className={`quotebtn buttoncolorgrad`}>
-                            <Link to={'/quote'} style={linkstyle} className='quotecontent'>
+                            <Link to={'/get-a-quote'} style={linkstyle} className='quotecontent'>
                                 <div className='quote'>
                                     <ClipboardList size={20} className='quoteicon'/>
                                     <div className='quoteWord'>Get a Quote</div>  
@@ -157,7 +157,7 @@ const Header = () => {
                                             <div style={linkstyle} className='linkbtn'>Contact</div>
                                         </div>
                                     </Link>                     
-                                    <Link to={'/quote'} className='navBarLinks'>
+                                    <Link to={'/get-a-quote'} className='navBarLinks'>
                                         <div className='smallLinklist'>
                                             <div style={linkstyle} className='linkbtn'>Get a Quote</div>
                                         </div>

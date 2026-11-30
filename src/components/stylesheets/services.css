@@ -1,350 +1,471 @@
-@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&display=swap');
-/* font-family: 'Plus Jakarta Sans', sans-serif; */
-
-body {
-    min-height: 100vh;
-    font-family: 'Roboto', sans-serif;
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
-}
-
-.Services {
-    max-width: 100%;
-    padding: 1rem;
-    min-height: 100vh;
-}
-.Servicers {
-    max-width: 100%;
-    flex-grow: 1;
-    padding: 1rem;
-    overflow-y: auto;
-    min-height: 100vh;
-}
-
-.searchForm {
-    width: 100%;
-    color: #ebeaea;
-    display: flex;
-    justify-content: flex-start;
-    margin: 0rem 0 0;
-    padding: 0 0.5rem 0.25rem;
-    border-bottom: 1px solid rgb(228, 228, 228);
-    background: transparent;
-    backdrop-filter: blur(50px);
-    position: sticky;
-    top: 80px;
-    z-index: 8;
-}
-.searchForm:hover {
-    background:#d6d6d6 ;
-}
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap');
 
 
-  
-.searchForm input[type='text'] {
-    flex-grow: 1;
-    max-width: 100%;
-    min-height: 48px;
-    font-weight: 500;
-    padding-left: 10px;
-    font-size: 30px;
-    border-radius: 40px;
-    background-color: #ffffff;
+body::-webkit-scrollbar {
+  display: none;
 }
-.searchForm input:hover{
-    background-color: #e9e9e9;
-    color: #000000;
+.txtColor{
+  color: #050B1A;
+  transition: 150ms ease-in-out 0ms;
+}
+.txtColor_Rev{
+  color: #FAFAFA;
+  transition: 150ms ease-in-out 0ms;
 }
 
-.searchForm input::placeholder{
-    color: #505050;
-    font-family:'Times New Roman', Times, serif;
-    margin-top: 30px;
-    padding-left: 5px;
-    font-size: 1em;
-    font-weight: 500;
-}
+.Services{
+  --sInk: #1b1448;
+  --sMuted: #5a5578;
+  --sPrimary: #5a38f5;
+  --sViolet: #5a2bd6;
+  --sTint: #ece6ff;
+  --sTintSoft: #f1edff;
+  --sBorder: #ebe6fb;
 
-td {
-    border: 1px, solid rgb(12, 12, 12);
-    padding: 0.25rem;
+  width: 100%;
+  min-height: 100vh;
+  transition: 150ms ease-in-out 0ms;
+  overflow-x: clip;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  font-family: "Sora", sans-serif;
+  color: var(--sInk);
 }
-
-.ServicePage {
-    width: 100%;
-    flex-grow: 1;
-    padding: 1rem;
-    overflow-y: auto;
-    background-color: #fff;
+.Services::before{
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background-image: url("../../assets/images/backgroundImgHome.png");
+  background-position: center top;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  opacity: 0.5;
+  pointer-events: none;
+  transform: translateZ(0);
+  will-change: transform;
 }
-
-.service {
-    margin-top: 1rem;
-    padding-bottom: 1rem;
-    border-bottom: 1px solid lightgray;
+.Services button{
+  font-family: inherit;
+}
+.Services .txtColor{
+  color: var(--sInk);
+}
+.Services button:focus-visible,
+.Services a:focus-visible{
+  outline: 2px solid var(--sPrimary);
+  outline-offset: 2px;
+}
+.servicesContainer{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-top: 55px;
+  padding: 0px 0px 0px 0px;
+  height: fit-content;
+  min-height: calc(100vh - 75px);
+  transition: 150ms ease-in-out 0ms;
+}
+.servicesFadeIn{
+  animation: servicesFade 250ms ease-out both;
+}
+@keyframes servicesFade{
+  from{
+    opacity: 0;
+    transform: translateY(8px);
   }
-
-.serviceDate {
-    font-size: 0.75rem;
-    padding-top: 1em;
-    margin-top: 0em;
-    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
-    color:#180000;
-    font-size: 0.6em;
-    margin-left: 1.5em;
-}
-  
-.serviceBody {
-    margin-top: 0.1em;
-    font-family:Georgia, 'Times New Roman', Times, serif;
-    color:#180000;
-    font-size: 1.4em;
-    text-align: center;
-}
-
-.Margintop{
-    padding-top: 2rem;
-}
-
-.Addbutton2{
-    height: 30vmin;
-    pointer-events: none;
-    cursor: pointer;
-    background: transparent;
-}
-
-.buttons2{
-    background: transparent;
-    border: #d8d8d8;
-    cursor: pointer;
-}
-.buttons2:hover{
-    transform: scale(1.1);
-}
-.buttontext2{
-    margin-top: -1em;
-    margin-bottom: 1em;
-    font-family:Arial, Helvetica, sans-serif;
-    font-size: 2em;
-    color: #b9b9b9;
-}
-.Pad{
-    margin-top: 2rem;
-    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-    color:#180000;
-    font-variant: small-caps;
-    text-align: center;
-    font-size: 1.3em;
-}
-
-.namess{
-    margin-top: 0.5em;
-    color:#180000;
-    font-variant: small-caps;
-    text-align: left;
-    margin-left: 0.8em;
-    font-size: 1.4em;
-    margin-bottom: 0.2em;
-    font-weight:700;
-}
-.names{
-    margin-top: 0.5em;
-    color:#180000;
-    font-variant: small-caps;
-    text-align: left;
-    margin-left: 0.8em;
-    font-size: 1.4em;
-    margin-bottom: 0.2em;
-    font-weight:700;
-}
-
-.sername{
-    width: 95%;
-    height: 2em;
-    background: rgb(221, 221, 221);
-    border: 2px solid gray;
-    border-radius: 8px;
-    padding-top: 0.5em;
-    font-size: 24px;
-    font-weight: 600;
-    color:#180000;
-    text-align: left;
-    margin-left: 0.5em;
-    padding-left: 0.3em;
-}
-
-.serdesc{
-    width: 95%;
-    height: 13em;
-    background: rgb(221, 221, 221);
-    border: 2px solid gray;
-    border-radius: 8px;
-    font-size: 24px;
-    font-weight: 600;
-    overflow-wrap: break-word;
-    font-style:normal;
-    color:#180000;
-    text-align: left;
-    margin-left: 0.5em;
-    padding-left: 0.3em;
-    padding-top: 0.5em;
-}
-
-.serpri{
-    width: 95%;
-    height: 2em;
-    background: rgb(221, 221, 221);
-    border: 2px solid gray;
-    border-radius: 8px;
-    padding-top: 0.5em;
-    font-size: 24px;
-    font-weight: 600;
-    color:#180000;
-    text-align: left;
-    margin-left: 0.5em;
-    padding-left: 0.3em;
-}
-.serid{
-    width: 95%;
-    height: 2em;
-    background: rgb(221, 221, 221);
-    border: 2px solid gray;
-    border-radius: 8px;
-    padding-top: 0.5em;
-    font-size: 24px;
-    font-weight: 600;
-    color:#180000;
-    text-align: left;
-    margin-left: 0.5em;
-    padding-left: 0.5em;
-}
-
-.Pad3{
-    margin-top: 1rem;
-    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-    color:#180000;
-    font-variant: small-caps;
-    text-align: center;
-    font-size: 2em;
-}
-.Pad4{
-    margin-top: 1rem;
-    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-    color:#180000;
-    font-variant: small-caps;
-    text-align: center;
-    font-size: 2.4em;
-    font-weight: 800;
-}
-
-.servicer li {
-    color: black;
-    list-style-type: none
+  to{
+    opacity: 1;
+    transform: translateY(0px);
   }
+}
+.servicesHero{
+  width: calc(100% - 25px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: fit-content;
+  gap: 10px;
+  padding: 5px 10px 5px 10px;
+  background: linear-gradient(90deg, #cf83ff1b 0%, #b53fff40 100%);
+}
+.servicesHeroText{
+  width: 30%;
+  text-align: left;
+}
+.servicesEyebrow{
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #4400ba;
+  height: 0px;
+}
+.servicesEyebrowDash{
+  width: 40px;
+  height: 1.5px;
+  background: #6c00ba;
+}
+.servicesHeadLine{
+  font-size: 56px;
+  font-weight: 800;
+  line-height: 1;
+  margin: 8px 0px 10px 0px;
+}
+.servicesSubLine{
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.55;
+  color: var(--sMuted);
+  margin: 0px;
+  width: 350px
+}
+.servicesHeroImgCont{
+  flex: none;
+  width: 69%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: auto;
+  object-fit: contain;
+}
+.servicesHeroImg{
+  width: 100%;
+}
 
-.servicer ul {
-    color: black;
-    list-style-type: none;
-    display: flex;
-    flex-wrap: nowrap;
-    align-items:flex-end;
+.servicesList{
+  width: 96%;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.serviceCard{
+  display: grid;
+  grid-template-columns: 170px minmax(0, 1fr);
+  column-gap: 18px;
+  align-items: start;
+  padding: 10px;
+  background: #ffffffe6;
+  border-radius: 16px;
+  box-shadow: 0 6px 24px rgba(90, 56, 245, 0.08);
+  transition: 150ms ease-in-out 0ms;
+  --bg-color: #fefefe;
+  border-left: 3px solid transparent;
+  background-image: 
+    linear-gradient(var(--bg-color), var(--bg-color)), 
+    linear-gradient(180deg, #3146ff 0%,#2c5dff 16%,#d67cff 32%,#fd4689 49%,#ff4e51 65%,#ff802b 82%,#ffb71c 100%);
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+  box-shadow: 0 6px 16px rgba(90, 56, 245, 0.12);
+}
+.serviceLead{
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 16px;
+  background: var(--sTintSoft);
+}
+/* for the default image */
+/* .serviceLeadFallback{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #8f7af0;
+  font-size: 40px;
+} */
+.serviceBody{
+  width: 100%;
+  text-align: left;
+}
+.serviceTitle{
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 1.25;
+  margin: 2px 0px 4px 0px;
+}
+.serviceDesc{
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--sMuted);
+  margin: 0px 0px 10px 0px;
+}
+.servicePills{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+  cursor: default;
+}
+.servicePill{
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  padding: 5px 12px;
+  border: 1px solid transparent;
+  border-radius: 99px;
+  background: var(--sTint);
+  color: var(--sViolet);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.3;
+  cursor: pointer;
+  transition: 150ms ease-in-out 0ms;
+}
+.servicePill:hover{
+  background: #ddd2ff;
+}
+.servicePillMore{
+  background: #ffffff;
+  border-color: #d9d2f3;
+}
+.servicePillMore:hover{
+  background: var(--sTintSoft);
+}
+.serviceStripHead{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+.serviceExplore{
+  font-size: 14px;
+  font-weight: 700;
+  color: #38008c;
+}
+.serviceExplore:hover{
+  color: #9300cd;
+}
+.serviceStripNav{
+  display: flex;
+  gap: 8px;
+  cursor: default;
+}
+.serviceNavBtn{
+  width: 32px;
+  height: 32px;
+  border: 0px;
+  border-radius: 50%;
+  background: var(--sPrimary);
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(90, 56, 245, 0.28);
+  transition: 150ms ease-in-out 0ms;
+}
+.serviceNavBtn:hover{
+  background: #4b2be0;
+}
+.serviceStrip{
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.serviceStrip::-webkit-scrollbar{
+  display: none;
+}
+.serviceThumb{
+  flex: 0 0 calc((100% - 40px) / 5);
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: 10px;
+  background: var(--sTintSoft);
+  scroll-snap-align: start;
+}
+.servicesCta{
+  width: calc(98% - 52px);
+  padding: 24px 25px;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  background-image: url("../../assets/images/serviceCtaBackground.png");
+  background-position: center top;
+  background-size: cover; 
+  background-repeat: no-repeat;
+  box-shadow: 0 8px 20px rgba(90, 56, 245, 0.3);
+}
+.servicesCtaHead{
+  font-size: 26px;
+  font-weight: 800;
+  line-height: 1.2;
+  margin: 0px 0px 4px 0px;
+  text-align: left;
+}
+.servicesCtaDesc{
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.4;
+  margin: 0px;
+}
+.servicesCtaButton{
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 46px;
+  padding: 0px 24px;
+  border-radius: 99px;
+  background: #ffffff;
+  color: #340065;
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: 150ms ease-in-out 0ms;
+}
+.servicesCtaButton:hover{
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(27, 20, 72, 0.25);
+  background: #340065;
+  color: #ffffff;
+}
+
+
+@media screen and (max-width:1050.98px){
+  .serviceThumb{
+    flex-basis: calc((100% - 30px) / 4);
+  }
+}
+@media screen and (max-width:899.98px){
+  .servicesHeadLine{
+    font-size: 46px;
+  }
+  .serviceCard{
+    grid-template-columns: 140px minmax(0, 1fr);
+  }
+  .serviceThumb{
+    flex-basis: calc((100% - 20px) / 3);
+  }
+  .servicesHeroText{
+    width: 35%;
+  }
+  .servicesEyebrow{
+    width: calc(100% - 75px);
+  }
+  .servicesEyebrowDash{
+    width: 35px;
+  }
+  .servicesHeadLine{
+    font-size: 45px;
+  }
+  .servicesSubLine{
+    font-size: 14px;
+    line-height: 1.35;
+    width: 320px
+  }
+  .servicesHeroImgCont{
+    width: 63%;
+  }
+}
+@media screen and (max-width:749.98px){
+  .servicesContainer{
+    margin-top: 50px;
+    gap: 10px;
+    min-height: calc(100vh - 70px);
+  }
+  .servicesEyebrow{
     justify-content: center;
   }
-  .servicer ol {
-    color: black;
-    list-style-type: none
-  }
-  
-  .servicer li {
-    padding: 1rem;
-  }
-  
-  .servicer li:hover, 
-  .servicer li:focus {
-    padding: 1rem;
-  }
-  
-  .servicer li a {
-    color: black;
-    text-decoration: none;
-  }
-  
-  .servicer li:hover, 
-  .servicer li:focus, 
-  .servicer li:hover a, 
-  .servicer li:focus a  {
-    color: #000000;
-  }
-  
-  .servicer li:hover a, 
-  .servicer li:focus a {
-    cursor:pointer;
-  }
-  
-  .Packager{
-    margin-top: 0.1em;
-    margin-bottom: 1em;
-    margin-right: 1em ;
-    margin-left: 1em ;
-    padding-right: 10px;
-    position:relative;
-    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-    color:#180000;
-    font-variant: small-caps;
-    background-color: #e7e7e7;
-    overflow-wrap: break-word;
-    text-align: left;
-    font-size: 1.5em;
-    height: 50vh;
-    width: 35vh;
-    border: 2px solid gray;
-    border-radius: 8px; 
-}
-
-.Packager:hover,
-.Packager:focus{
-    background-color: #808080;
-    transform: scale(1.05);
-    border: 2px solid rgb(0, 0, 0);
-    border-radius: 8px;
-    box-shadow: 0px, 0px, 15px, 0px;
-}
-
-.imageone{
-    height: 25vmin;
-    pointer-events: none;
-    background: transparent;
-    border: #d8d8d8;
-}
-.imagetwo{
-    height: 25vmin;
-    pointer-events: none;
-    background: transparent;
-    border: #d8d8d8;
-}
-.imagethree{
-    height: 25vmin;
-    pointer-events: none;
-    background: transparent;
-    border: #d8d8d8;
-}
-.Packager img{
-    height: 8em;
-    width: 8em;
-    margin-left: 10px;
-    margin-top: 5px;
-    margin-bottom: -13px;
-    border: #d8d8d8;
-}
-
-.packit{
+  .servicesHeroText{
+    width: 100%;
     display: flex;
-    flex-wrap: wrap;
-    justify-content: left;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  .servicesHero{
+    padding-top: 10px;
+  }
+  .servicesHeadLine{
+    font-size: 40px;
+    margin: 6px 0px 0px 0px;
+  }
+  .servicesSubLine,
+  .servicesHeroImgCont{
+    display: none;
+  }
+  .servicesList{
+    gap: 14px;
+  }
+  .serviceCard{
+    grid-template-columns: 96px minmax(0, 1fr);
+    column-gap: 12px;
+    padding: 12px;
+    border-radius: 18px;
+  }
+  .serviceLead{
+    border-radius: 12px;
+  }
+  .serviceTitle{
+    font-size: 19px;
+  }
+  .serviceDesc{
+    font-size: 13px;
+  }
+  .serviceExplore{
+    font-size: 13px;
+  }
+  .serviceThumb{
+    flex-basis: 44%;
+  }
+  .servicesCta{
+    padding: 15px 25px;
+  }
+  .servicesCtaHead{
+    font-size: 21px;
+  }
+  .servicesCtaDesc{
+    display: none;
+  }
+  .servicesCtaButton{
+    height: 42px;
+    padding: 0px 15px;
+    font-size: 13px;
+  }
+}
+@media screen and (max-width:479.98px){
+  .serviceCard{
+    grid-template-columns: 84px minmax(0, 1fr);
+  }
+  .serviceTitle{
+    font-size: 17px;
+  }
+  .servicesCta{
+    flex-direction: column;
+    width: calc(98% - 25px);
+    padding: 10px 10px;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+  .servicesCtaButton{
+    width: 80%;
+    justify-content: center;
+  }
 }
 
-.error2{
-    color:#ff0000;
-    font-family:'Times New Roman', Times, serif;
-    font-size: 1.5em;
+@media (prefers-reduced-motion: reduce) {
+  .servicesFadeIn{
+    animation: none;
+  }
+  .Services *,
+  .Services *::before,
+  .Services *::after {
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

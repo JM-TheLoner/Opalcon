@@ -3,6 +3,7 @@
 // Options: plain string lists. Keys can vary per service; the page renders only the keys that exist. 
 // "Other ..." entries are NOT stored here. The quote builder adds them in the sent form and doesn't touch this code.
 // Gallery images live in images.js and point back here via serviceIds.
+import dispImg from '../assets/images/kingfisher.png'
 
 const SubServices = [
 // ==========================================
@@ -13,7 +14,10 @@ const SubServices = [
     id: "book-publication-printing",
     categoryId: "cat_print",
     title: "Book & Publication Printing",
-    description: "Books, magazines, catalogues and other bound publications.",
+    description: "Books, magazines, catalogues and other bound publications.",    
+    image: dispImg,
+    turnAround: '3-5 Days',
+    minOrder: '10',
     options: {
       formats: [
         "Paperback",
@@ -54,7 +58,10 @@ const SubServices = [
     id: "marketing-promotional-materials",
     categoryId: "cat_print",
     title: "Marketing & Promotional Materials",
-    description: "Printed promotional materials such as flyers, brochures, posters, leaflets and catalogues.",
+    description: "Printed promotional materials such as flyers, brochures, posters, leaflets and catalogues.",    
+    image: dispImg,
+    turnAround: '3-5 Days',
+    minOrder: '100',
     options: {
       formats: [
         "Flyers",
@@ -98,7 +105,10 @@ const SubServices = [
     id: "business-stationery",
     categoryId: "cat_print",
     title: "Business Stationery",
-    description: "Professionally printed stationery for businesses, offices and organisations.",
+    description: "Professionally printed stationery for businesses, offices and organisations.",    
+    image: dispImg,
+    turnAround: '2-4 Days',
+    minOrder: '50',
     options: {
       products: [
         "Letterheads",
@@ -142,7 +152,10 @@ const SubServices = [
     id: "cards-invitations",
     categoryId: "cat_print",
     title: "Cards & Invitations",
-    description: "Custom-designed and printed cards for business, personal occasions, events and special announcements.",
+    description: "Custom-designed and printed cards for business, personal occasions, events and special announcements.",    
+    image: dispImg,
+    turnAround: '4-6 Days',
+    minOrder: '100',
     options: {
       formats: [
         "Flat Cards",
@@ -189,7 +202,10 @@ const SubServices = [
     id: "stickers-labels",
     categoryId: "cat_print",
     title: "Stickers & Labels",
-    description: "Custom printed stickers and product labels for packaging, branding, promotion and identification.",
+    description: "Custom printed stickers and product labels for packaging, branding, promotion and identification.",    
+    image: dispImg,
+    turnAround: '1-3 Days',
+    minOrder: '50',
     options: {
       types: [
         "Paper Stickers",
@@ -240,7 +256,10 @@ const SubServices = [
     id: "packaging-product-printing",
     categoryId: "cat_print",
     title: "Packaging & Product Printing",
-    description: "Custom printed packaging and branded product materials for retail, food, gifts and other products.",
+    description: "Custom printed packaging and branded product materials for retail, food, gifts and other products.",    
+    image: dispImg,
+    turnAround: '5-7 Days',
+    minOrder: '10',
     options: {
       packagingTypes: [
         "Paper Bags",
@@ -294,7 +313,10 @@ const SubServices = [
     id: "t-shirt-printing",
     categoryId: "cat_apparel",
     title: "T-shirt Printing",
-    description: "Custom printed and branded T-shirts for businesses, events, organisations and personal use.",
+    description: "Custom printed and branded T-shirts for businesses, events, organisations and personal use.",    
+    image: dispImg,
+    turnAround: '3-5 Days',
+    minOrder: '25',
     options: {
       garmentTypes: [
         "Round-neck T-shirt",
@@ -326,7 +348,10 @@ const SubServices = [
     id: "custom-clothing-uniforms",
     categoryId: "cat_apparel",
     title: "Custom Clothing & Uniforms",
-    description: "Custom-made clothing, corporate uniforms, workwear and branded garments.",
+    description: "Custom-made clothing, corporate uniforms, workwear and branded garments.",    
+    image: dispImg,
+    turnAround: '14-21 Days',
+    minOrder: '25',
     options: {
       garmentTypes: [
         "Corporate Shirts",
@@ -369,7 +394,10 @@ const SubServices = [
     id: "bags-accessories",
     categoryId: "cat_apparel",
     title: "Bags & Accessories",
-    description: "Custom branded bags and accessories for businesses, events, promotions and everyday use.",
+    description: "Custom branded bags and accessories for businesses, events, promotions and everyday use.",    
+    image: dispImg,
+    turnAround: '10-15 Days',
+    minOrder: '30',
     options: {
       productTypes: [
         "Tote Bags",
@@ -410,7 +438,10 @@ const SubServices = [
     id: "headwear-printing",
     categoryId: "cat_apparel",
     title: "Headwear Printing",
-    description: "Custom branded caps, hats and other headwear for promotional, corporate and personal use.",
+    description: "Custom branded caps, hats and other headwear for promotional, corporate and personal use.",    
+    image: dispImg,
+    turnAround: '7-10 Days',
+    minOrder: '50',
     options: {
       styles: [
         "Baseball Caps",
@@ -448,7 +479,10 @@ const SubServices = [
     id: "drinkware-printing",
     categoryId: "cat_apparel",
     title: "Drinkware Printing",
-    description: "Custom printed and branded mugs, bottles, tumblers and other drinkware.",
+    description: "Custom printed and branded mugs, bottles, tumblers and other drinkware.",    
+    image: dispImg,
+    turnAround: '5-7 Days',
+    minOrder: '25',
     options: {
       productTypes: [
         "Ceramic Mugs",
@@ -486,7 +520,10 @@ const SubServices = [
     id: "corporate-promotional-merchandise",
     categoryId: "cat_apparel",
     title: "Corporate & Promotional Merchandise",
-    description: "Custom branded merchandise and promotional products for businesses, events and organisations.",
+    description: "Custom branded merchandise and promotional products for businesses, events and organisations.",    
+    image: dispImg,
+    turnAround: '30-35 Days',
+    minOrder: '20',
     options: {
       productTypes: [
         "Pens",
@@ -534,7 +571,9 @@ const SubServices = [
     id: "banner-printing",
     categoryId: "cat_signage",
     title: "Banner Printing",
-    description: "Custom printed banners for advertising, events, promotions and outdoor displays.",
+    description: "Custom printed banners for advertising, events, promotions and outdoor displays.",    
+    image: dispImg,
+    turnAround: '14-21 Days',
     options: {
       materials: [
         "PVC Flex Banner",
@@ -568,7 +607,9 @@ const SubServices = [
     id: "signboard-production",
     categoryId: "cat_signage",
     title: "Signboard Production",
-    description: "Custom fabricated signboards for shops, offices, buildings and commercial spaces.",
+    description: "Custom fabricated signboards for shops, offices, buildings and commercial spaces.",    
+    image: dispImg,
+    turnAround: '14-21 Days',
     options: {
       types: [
         "Flat Signboards",
@@ -612,7 +653,9 @@ const SubServices = [
     id: "large-format-printing",
     categoryId: "cat_signage",
     title: "Large Format Printing",
-    description: "Large-scale printed graphics for advertising, branding, exhibitions and commercial displays.",
+    description: "Large-scale printed graphics for advertising, branding, exhibitions and commercial displays.",    
+    image: dispImg,
+    turnAround: '10-15 Days',
     options: {
       applications: [
         "Posters",
@@ -651,7 +694,9 @@ const SubServices = [
     id: "vehicle-branding",
     categoryId: "cat_signage",
     title: "Vehicle Branding",
-    description: "Custom vehicle graphics and branding for cars, vans, buses and commercial fleets.",
+    description: "Custom vehicle graphics and branding for cars, vans, buses and commercial fleets.",    
+    image: dispImg,
+    turnAround: '14-21 Days',
     options: {
       coverageTypes: [
         "Full Vehicle Wrap",
@@ -687,7 +732,9 @@ const SubServices = [
     id: "wall-window-graphics",
     categoryId: "cat_signage",
     title: "Wall & Window Graphics",
-    description: "Decorative and promotional graphics for interior walls, glass surfaces and commercial windows.",
+    description: "Decorative and promotional graphics for interior walls, glass surfaces and commercial windows.",    
+    image: dispImg,
+    turnAround: '7-14 Days',
     options: {
       applications: [
         "Wall Murals",
@@ -725,7 +772,10 @@ const SubServices = [
     id: "exhibition-display-materials",
     categoryId: "cat_signage",
     title: "Exhibition & Display Materials",
-    description: "Printed display systems and branded materials for exhibitions, trade shows, events and promotional spaces.",
+    description: "Printed display systems and branded materials for exhibitions, trade shows, events and promotional spaces.",    
+    image: dispImg,
+    turnAround: '10-15 Days',
+    minOrder: '3',
     options: {
       displayTypes: [
         "Roll-up Banners",
@@ -769,7 +819,9 @@ const SubServices = [
     id: "logo-design",
     categoryId: "cat_design",
     title: "Logo Design",
-    description: "Custom logo creation to establish a distinctive and recognisable visual identity for a business or brand.",
+    description: "Custom logo creation to establish a distinctive and recognisable visual identity for a business or brand.",    
+    image: dispImg,
+    turnAround: '5-7 Days',
     options: {
       logoTypes: [
         "Wordmark",
@@ -802,7 +854,9 @@ const SubServices = [
     id: "brand-identity-design",
     categoryId: "cat_design",
     title: "Brand Identity Design",
-    description: "A cohesive visual identity system covering the core design elements used to represent a brand consistently.",
+    description: "A cohesive visual identity system covering the core design elements used to represent a brand consistently.",    
+    image: dispImg,
+    turnAround: '7-14 Days',
     options: {
       identityElements: [
         "Logo System",
@@ -835,7 +889,9 @@ const SubServices = [
     id: "marketing-promotional-design",
     categoryId: "cat_design",
     title: "Marketing & Promotional Design",
-    description: "Creative design of marketing and advertising materials for campaigns, promotions and business communication.",
+    description: "Creative design of marketing and advertising materials for campaigns, promotions and business communication.",    
+    image: dispImg,
+    turnAround: '21-25 Days',
     options: {
       designTypes: [
         "Flyer Design",
@@ -867,7 +923,9 @@ const SubServices = [
     id: "print-design-layout",
     categoryId: "cat_design",
     title: "Print Design & Layout",
-    description: "Professional layout and artwork preparation for printed publications, marketing materials and business documents.",
+    description: "Professional layout and artwork preparation for printed publications, marketing materials and business documents.",    
+    image: dispImg,
+    turnAround: '10-15 Days',
     options: {
       designTypes: [
         "Book Layout",
@@ -899,7 +957,9 @@ const SubServices = [
     id: "packaging-design",
     categoryId: "cat_design",
     title: "Packaging Design",
-    description: "Creative and structural packaging design that combines product presentation, brand identity and practical packaging requirements.",
+    description: "Creative and structural packaging design that combines product presentation, brand identity and practical packaging requirements.",    
+    image: dispImg,
+    turnAround: '14-21 Days',
     options: {
       packagingTypes: [
         "Product Box",
@@ -931,7 +991,9 @@ const SubServices = [
     id: "illustration-custom-graphics",
     categoryId: "cat_design",
     title: "Illustration & Custom Graphics",
-    description: "Custom illustrations, visual assets and graphic artwork for branding, marketing, publications and digital use.",
+    description: "Custom illustrations, visual assets and graphic artwork for branding, marketing, publications and digital use.",    
+    image: dispImg,
+    turnAround: '7-10 Days',
     options: {
       illustrationStyles: [
         "Vector Illustration",
@@ -966,7 +1028,9 @@ const SubServices = [
     id: "website-design-development",
     categoryId: "cat_digital",
     title: "Website Design & Development",
-    description: "Custom website design and development for businesses, organisations, individuals and brands.",
+    description: "Custom website design and development for businesses, organisations, individuals and brands.",    
+    image: dispImg,
+    turnAround: '30-90 Days',
     options: {
       websiteTypes: [
         "Business Website",
@@ -1003,7 +1067,9 @@ const SubServices = [
     id: "ui-ux-design",
     categoryId: "cat_digital",
     title: "UI/UX Design",
-    description: "User interface and user experience design for websites, mobile applications and digital products.",
+    description: "User interface and user experience design for websites, mobile applications and digital products.",    
+    image: dispImg,
+    turnAround: '15-30 Days',
     options: {
       designTypes: [
         "Website UI/UX",
@@ -1032,7 +1098,9 @@ const SubServices = [
     id: "website-redesign",
     categoryId: "cat_digital",
     title: "Website Redesign",
-    description: "Visual and structural improvements to existing websites to improve their appearance, usability and functionality.",
+    description: "Visual and structural improvements to existing websites to improve their appearance, usability and functionality.",    
+    image: dispImg,
+    turnAround: '30-60 Days',
     options: {
       redesignAreas: [
         "Visual Design Refresh",

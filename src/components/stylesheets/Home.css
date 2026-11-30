@@ -113,8 +113,8 @@ body::-webkit-scrollbar {
   background-size: cover; 
   background-repeat: no-repeat;
   padding: 15px 0px 15px 0px;
-  border-bottom-left-radius: 7px;
-  border-bottom-right-radius: 7px;
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
 }
 .leftside{
   width:44%;
@@ -317,15 +317,15 @@ body::-webkit-scrollbar {
 }
 .qualityStrip{
   transition: 150ms ease-in-out 0ms;
-  background-color: #f8f2ffb2;
+  background-color: #ffffffe6;
   width: 100%;
   height: 100%;
-  border-radius: 7px;
-  border: 1px solid #fafafcdd;
+  border-radius: 12px;
+  border: 1px solid #ebe6fb;
   display: flex;
   justify-content: space-evenly;
   align-items: center;
-  padding: 5px 0px 0px 0px;
+  padding: 5px 0px 5px 0px;
 }
 .quality{
   width: 20%;
@@ -340,14 +340,15 @@ body::-webkit-scrollbar {
 .qualityIcon{
   height: 55px;
   width: 55px;
-  border-radius: 28px;
-  background-color: #d7b4ffb2;
+  border-radius: 16px;
+  background-color: #f1edff;
   display: flex;
   justify-content: center;
   align-items: center;
+  transition: 150ms ease-in-out 0ms;
 }
 .qualityBorder{
-  border-right: 1.5px solid #9e8da37c ;
+  border-right: 1.5px solid #ebe6fb ;
 }
 .qualityIconSize{
   font-size: 40px;
@@ -371,6 +372,7 @@ body::-webkit-scrollbar {
   font-size: 11px;
   font-weight: 500;
   line-height: 1.2;
+  color: #413d56;
 }
 .HomeLayerThree{
   display: flex;
@@ -380,9 +382,11 @@ body::-webkit-scrollbar {
   width: 100%;
   height: fit-content;
   transition: 150ms ease-in-out 0ms;
-  border-radius: 7px;
+  border-radius: 12px;
+  border: 1px solid #e3dafc;
   padding: 10px 0px 10px 0px;
-  background-color: #d9b0ffab;
+  background-color: #efeaffd9;
+  box-shadow: 0 6px 24px rgba(90, 56, 245, 0.08);
 }
 .layerThreeTop{
   display:flex;
@@ -401,14 +405,14 @@ body::-webkit-scrollbar {
   align-items: center;
 }
 .LayerThreeHeadWrap{
-  background: #f4f4ff;
+  background: #ffffff;
   height: 100%;
   width: 100%;
   border-radius: 12.5px;
   display: flex;
   align-items: center;
   justify-content: center;
-  --bg-color: #f4f4ff;
+  --bg-color: #ffffff;
   border: 1px solid transparent;
   background-image: 
     linear-gradient(var(--bg-color), var(--bg-color)), 
@@ -440,15 +444,13 @@ body::-webkit-scrollbar {
   font-size: 25px;
   font-weight: 800;
   letter-spacing: 0px;
-  font-stretch: 150%
 }
 .layerThreeLighter{
   transition: 150ms ease-in-out 0ms;
   font-family: "Sora", sans-serif;
   font-size: 13px;
-  font-weight: 600;
+  font-weight: 500;
   letter-spacing: 0px;
-  font-stretch: 150%
 }
 .LayerThreeBottom{
   width: 95%;
@@ -458,9 +460,10 @@ body::-webkit-scrollbar {
   justify-content: center;
   column-gap: 25px;
   align-items: center;
-  background-color: #f8f2ffb2;
   border-radius: 12px;
-  border: 1px solid #fafafcdd;
+  background-color: #ffffff;
+  border: 1px solid #ebe6fb;
+  box-shadow: 0 2px 10px rgba(90, 56, 245, 0.07);
 }
 .processSteps{
   width: 68%;
@@ -471,9 +474,10 @@ body::-webkit-scrollbar {
 .stepCont{
   width: 23%;
   height: 120px;
-  border: 1px solid #fafafcdd;
-  border-radius: 12px;
-  background-color: #ead7ff62;
+  border: 1px solid #ebe6fb;
+  border-radius: 16px;
+  background-color: #faf8ff;
+  transition: 150ms ease-in-out 0ms;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -482,8 +486,8 @@ body::-webkit-scrollbar {
 .stepImg{
   height: 45px;
   width: 45px;
-  border-radius: 23px;
-  background-color: #d7b4ffb2;
+  border-radius: 14px;
+  background-color: #ece6ff;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -501,8 +505,9 @@ body::-webkit-scrollbar {
   transition: 150ms ease-in-out 0ms;
   font-family: "Sora", sans-serif;
   font-size: 11px;
-  font-weight: 600;
+  font-weight: 500;
   line-height: 1.2;
+  color: #413d56;
 }
 .processArrow{
   display: flex;
@@ -520,7 +525,7 @@ body::-webkit-scrollbar {
   height: 130px;
   display: flex;
   justify-content: center;
-  border-left: 1.5px solid #a0a0a0aa;
+  border-left: 1.5px solid #cecbdd;
 }
 .aboutPlug{
   width: 75%;
@@ -528,31 +533,28 @@ body::-webkit-scrollbar {
   display: flex;
   flex-direction: column;
   justify-content: space-around;
-  align-items: start;
-  border: 1px solid #fafafcdd;
-  border-radius: 12px;
-  background-color: #ead7ffb2;
+  align-items: center;
+  border: 1px solid #ebe6fb;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #f1edff 0%, #ece6ff 100%);
 }
 .aboutPlugHead{
-  margin-left: 10px;
   transition: 150ms ease-in-out 0ms;
   font-family: "Sora", sans-serif;
   font-size: 15px;
   font-weight: 800;
   line-height: 1.2;
-  text-align: left;
+  text-align: center;
 }
 .aboutPlugText{
-  margin-left: 10px;
   transition: 150ms ease-in-out 0ms;
   font-family: "Sora", sans-serif;
   font-size: 10px;
   font-weight: 600;
-  text-align: left;
+  text-align: center;
   line-height: 1.2;
 }
 .aboutPlugButt{
-  margin-left: 10px;
   width: 150px;
   height: 30px;
   position: relative; 
@@ -561,11 +563,13 @@ body::-webkit-scrollbar {
   justify-content: center;
   align-items: center;
   border: 1px solid #9000d335;
+  background-color: #8100eb;
+  box-shadow: 0 4px 10px rgba(90, 56, 245, 0.28);
   cursor: pointer;
   transition: 150ms ease-in-out 0ms;
 }
 .plugseeWork{
-  color: #fff4f4;
+  color: #fff9f9;
   width: fit-content;
   gap: 5px;
   height: 95%;
@@ -596,10 +600,11 @@ body::-webkit-scrollbar {
   width: 100%;
   height: fit-content;
   transition: 150ms ease-in-out 0ms;
-  background-color: #f8f2ffb2;
   width: 100%;
-  border-radius: 7px;
-  border: 1px solid #fafafcdd;
+  border-radius: 12px;
+  background-color: #ffffffe6;
+  border: 1px solid #ebe6fb;
+  box-shadow: 0 6px 24px rgba(90, 56, 245, 0.08);
   padding: 0px 0px 8px 0px
 }
 .layerFourTop{
@@ -621,6 +626,8 @@ body::-webkit-scrollbar {
   font-size: 13px;
   font-weight: 800;
   letter-spacing: 0px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
 }
 .brandLogoList{
   display: flex;
@@ -632,7 +639,11 @@ body::-webkit-scrollbar {
 .brandLogo{
   height:70px;
   filter: grayscale(100%) sepia(100%) hue-rotate(235deg) saturate(400%);
-  opacity: 0.9;
+  opacity: 0.75;
+  transition: 150ms ease-in-out 0ms;
+}
+.brandLogo:hover{
+  opacity: 1;
 }
 .HomeLayerFive{
   display: flex;
@@ -645,8 +656,8 @@ body::-webkit-scrollbar {
   background-size: cover; 
   background-repeat: no-repeat;
   padding: 15px 0px 15px 0px;
-  border-top-left-radius: 7px;
-  border-top-right-radius: 7px;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
 }
 .layerFive{
   display: flex;
@@ -696,6 +707,13 @@ body::-webkit-scrollbar {
   background-color: #fff4f4;
   cursor: pointer;
   transition: 150ms ease-in-out 0ms;
+}
+.layerFiveCTAButton:hover{
+  transform: translateY(-1px);
+  background-color: #b04fff;
+}
+.layerFiveCTAButton:hover .layerFiveCTASeeWork{
+  color: #fff4f4;
 }
 .layerFiveCTASeeWork{
   color: #5700ae;

@@ -3,12 +3,11 @@ import About from './components/pages/About';
 import Services from './components/pages/Services';
 import ServiceDetails from './components/pages/ServiceDetails';
 import Contact from './components/pages/Contact';
-import QuoteList from './components/pages/QuoteList';
+import QuoteLister from './components/pages/QuoteLister';
 import QuoteBuilder from './components/pages/QuoteBuilder';
 import Pagenotfound from './components/pages/PageNotFound';
 import { Route, Routes } from 'react-router-dom'
 import { DataProvider } from './context/DataContext';
-import QuoteProvider from './context/QuoteContext';
 
 function App() {
 
@@ -20,10 +19,10 @@ function App() {
           <Route exact path="/" element={<Home/>}></Route>
           <Route exact path="/about" element={<About/>}></Route>
           <Route exact path="/services" element={<Services/>}></Route>
-          <Route exact path="/services/:id" element={<ServiceDetails/>}></Route>
+          <Route exact path="/services/:categoryId" element={<ServiceDetails/>}></Route>
           <Route exact path="/contact" element={<Contact/>}></Route>
-          <Route exact path="/quote" element={<QuoteList/>}></Route>
-          <Route exact path="/getquote" element={<QuoteBuilder/>}></Route>
+          <Route exact path="/get-a-quote" element={<QuoteLister/>}></Route>
+          <Route exact path="/get-a-quote/add" element={<QuoteBuilder/>}></Route>
           <Route exact path='/*' element={<Pagenotfound/>}></Route>
         </Routes>
       </DataProvider>

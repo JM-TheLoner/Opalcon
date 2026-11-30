@@ -50,20 +50,28 @@ const About = () => {
             <div className='topLayerTextWrapper'>
               <div className='headLineContainer'>
                 <div className="headWrap">
-                  <h1 className="headLine ">About Us</h1> 
+                  <h1 className="headLine ">Our Story</h1> 
                 </div>
               </div>
               <h1 className='story' style={{display:"flex"}}>
-                <div className='txtColor' style={{marginRight:"10px"}}>Our</div>
-                <div className='abtTxtColorRGB'>Story</div>
+                <div className='txtColor' style={{marginRight:"10px"}}>Ideas To</div>
+                <div className='abtTxtColorRGB'>Reality</div>
               </h1>
               <div className='borderBottom'></div>
               <div className='paragraph'>
-                <p className='paraHead txtColor' style={{marginTop:'5px'}}>
-                  Turning ideas into meaningful visual experiences.
+                <p className='paraHead' style={{marginTop:'5px'}}>
+                  Your vision. Our creativity. Real Impact.
                 </p>
-                <p className='paraTxt txtColor' style={{marginTop:'8px'}}>
-                  At Opalcon, we're more than just an advertising and branding company. We're your creative partner. From concept down to completion, we help businesses and individuals bring their ideas to life with quality, precision and style.
+                <p className='paraTxt' style={{marginTop:'8px'}}>
+                  <p>
+                    At Opalcon, we believe every great idea deserves to be brought to life. We combine creativity, thoughtful design, and practical solutions to help individuals and businesses communicate, connect, and stand out.
+                  </p>
+                  <p>
+                    From print and production to branding, signage, apparel, and digital solutions, we focus on understanding your vision, paying attention to the details, and delivering quality results.
+                  </p>
+                  <p>
+                    Every project is an opportunity to create something meaningful, and we're here to make that journey simple, collaborative, and rewarding.
+                  </p>
                 </p>
               </div>
               <div className={`aboutbtn aboutbuttoncolorgrad`}>

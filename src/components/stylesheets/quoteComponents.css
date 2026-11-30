@@ -1,0 +1,955 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap');
+
+
+body::-webkit-scrollbar {
+  display: none;
+}
+.quoteTxtColorRGB{
+  width: fit-content;
+  background: linear-gradient(90deg,#3146ff 0%,#4173ff 33%,#d67cff 66%,#920cff 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  line-height: 1.2;
+  transition: 150ms ease-in-out 0ms;
+}
+.quoteTxtColorRGB_Rev{
+  width: fit-content;
+  background: linear-gradient(0deg,#ff44ef 0% ,#ff2676 30%,#ff3336 50%,#ff7214 70%,#ffb20b 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  line-height: 1.2;
+  transition: 150ms ease-in-out 0ms;
+}
+.quoteTxtColorRGB_Full{
+  width: fit-content;
+  background: linear-gradient(90deg,#ae00ff 0%,#fd4689 79%,#ff4e51 85%,#ff802b 92%,#ffb71c 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  line-height: 1.2;
+  transition: 150ms ease-in-out 0ms;
+}
+.quoteButtonColorGrad{
+  background: linear-gradient(90deg,#5a38f5 0%,#8450f6 100%);
+  transition: 150ms ease-in-out 0ms;
+}
+.txtColor{
+  color: #050B1A;
+  transition: 150ms ease-in-out 0ms;
+}
+.txtColor_Rev{
+  color: #FAFAFA;
+  transition: 150ms ease-in-out 0ms;
+}
+
+
+/* Quote Lister Section */
+
+
+.QuoteLister{
+  --qInk: #1b1448;
+  --qMuted: #5a5578;
+  --qSoft: #6f6a8c;
+  --qPrimary: #5a38f5;
+  --qViolet: #5a2bd6;
+  --qTint: #ece6ff;
+  --qTintSoft: #f1edff;
+  --qBorder: #ebe6fb;
+  --qField: #e0daf5;
+  --qDanger: #c0262d;
+  --qNumber: linear-gradient(135deg, #6a2cf5 0%, #b02fe0 65%, #ff6b6b 100%);
+
+  width: 100%;
+  height: 100%;
+  min-height: 100vh;
+  transition: 150ms ease-in-out 0ms;
+  overflow-x: hidden;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  font-family: "Sora", sans-serif;
+  color: var(--qInk);
+}
+.QuoteLister::before{
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background-image: url("../../assets/images/backgroundImgHome.png");
+  background-position: center top;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  opacity: 0.5;
+  pointer-events: none;
+}
+.QuoteLister button,
+.QuoteLister input,
+.QuoteLister textarea{
+  font-family: inherit;
+}
+.QuoteLister .txtColor{
+  color: var(--qInk);
+}
+.QuoteLister button:focus-visible,
+.QuoteLister a:focus-visible{
+  outline: 2px solid var(--qPrimary);
+  outline-offset: 2px;
+}
+/* Header is 55px (50px under 750px) and the footer is 20px, so on wide screens the
+   container is exactly the rest of the screen. min-height lets it grow on short screens. */
+.quoteContainer{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  margin-top: 65px;
+  padding: 8px 0px 8px 0px;
+  min-height: calc(100vh - 75px);
+  transition: 150ms ease-in-out 0ms;
+}
+.quoteHeadSection{
+  position: relative;
+  flex: none;
+  width: 96%;
+  max-width: 1100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.quoteEyebrow{
+  position: relative;
+  font-size: 12px;
+  font-weight: 600;
+  color: #5700ae;
+  background: #d9d7ffad;
+  padding: 3px 13px;
+  border-radius: 99px;
+}
+.quoteHeadLine{
+  position: relative;
+  font-size: 40px;
+  font-weight: 800;
+  line-height: 1.1;
+  margin: 0px 0px 3px 0px;
+}
+.quoteSubLine{
+  position: relative;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.3;
+  margin: 0px;
+}
+/* The grid takes the height that is left. The list card scrolls inside itself. */
+.quoteGrid{
+  flex: 1;
+  min-height: 0;
+  width: 95%;
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr) auto;
+  grid-template-areas:
+    "list contact"
+    "send send";
+  gap: 14px 15px;
+}
+.quoteListCard{
+  grid-area: list;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  background: #fbf9ff;
+  border: 1px solid var(--qBorder);
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 6px 24px rgba(90, 56, 245, 0.08);
+}
+.contactCard{
+  grid-area: contact;
+  min-height: 0;
+  overflow-y: auto;
+  scrollbar-width: none;
+  background: #fbf9ff;
+  border: 1px solid var(--qBorder);
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 6px 24px rgba(90, 56, 245, 0.08);
+}
+.contactCard::-webkit-scrollbar{
+  display: none;
+}
+.sendRow{
+  grid-area: send;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+
+/* Quote List Card Section */
+
+
+.quoteCardHead{
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 8px;
+  padding-bottom: 6px;
+  border-bottom: 1.5px solid #9e8da37c;
+}
+.contactCardHead{
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+.quoteHeadIcon,
+.contactHeadIcon{
+  flex: none;
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: var(--qTintSoft);
+  color: var(--qViolet);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 26px;
+}
+.quoteHeadText{
+  flex: 1 1 180px;
+  min-width: 0;
+}
+.contactHeadText{
+  min-width: 0;
+}
+.quoteCardTitle,
+.contactCardTitle{
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.25;
+  margin: 0px 0px 2px 0px;
+  text-align: left;
+}
+.quoteCardDesc,
+.contactCardDesc{
+  font-size: 12.5px;
+  font-weight: 500;
+  line-height: 1.3;
+  margin: 0px;
+  text-align: left;
+}
+.quoteHeadButtons{
+  display: flex;
+  gap: 10px;
+  margin-left: auto;
+}
+.quoteAddButton,
+.quoteClearButton{
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  height: 38px;
+  width: 125px;
+  padding: 0px 13px;
+  border-radius: 19px;
+  border: 1px solid transparent;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: 150ms ease-in-out 0ms;
+}
+.quoteAddButton svg,
+.quoteClearButton svg{
+  font-size: 18px;
+}
+.quoteAddButton{
+  background: #690cfe;
+  color: #fbf9ff;
+  box-shadow: 0 6px 14px rgba(90, 56, 245, 0.28);
+}
+.quoteAddButton:hover{
+  background: #5400da;
+  transform: translateY(-1px);
+}
+.quoteClearButton{
+  background: #fbf9ff;
+  border-color: #939393c7;
+  color: #4a2bd0;
+}
+.quoteClearButton:hover{
+  background: var(--qTintSoft);
+  color: #ce0000;
+  transform: translateY(-1px);
+}
+
+
+.quoteItems{
+  list-style: none;
+  margin: 0px;
+  padding: 0px;
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 2px 8px 0px 2px;
+  scrollbar-width: thin;
+  scrollbar-color: #cfc5fa transparent;
+}
+.quoteItems::-webkit-scrollbar{
+  width: 6px;
+}
+.quoteItems::-webkit-scrollbar-thumb{
+  background: #cfc5fa;
+  border-radius: 99px;
+}
+/* Spacing lives on each item (not the list gap) so it can collapse with a removed item. */
+.quoteItem{
+  margin: 0px 0px 12px 0px;
+  display: grid;
+  grid-template-rows: 1fr;
+  opacity: 1;
+  transition: grid-template-rows 300ms ease-in-out, margin-bottom 300ms ease-in-out, opacity 200ms ease-in-out;
+}
+.quoteItemInner{
+  min-height: 0;
+  overflow: hidden;
+}
+.quoteItemLeaving{
+  grid-template-rows: 0fr;
+  margin-bottom: 0px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+
+.quoteEmpty{
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  min-height: 260px;
+  padding: 24px 10px 30px 10px;
+}
+.quoteEmptyArt{
+  position: relative;
+  width: 150px;
+  height: 108px;
+  border-radius: 54px 54px 46px 46px;
+  background: var(--qTint);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 18px;
+}
+.quoteEmptyDoc{
+  font-size: 54px;
+  color: #8f7af0;
+}
+.quoteEmptyPlus{
+  position: absolute;
+  right: 16px;
+  bottom: 4px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--qPrimary);
+  color: #fbf9ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  box-shadow: 0 4px 10px rgba(90, 56, 245, 0.3);
+}
+.quoteEmptyHead{
+  font-size: 18px;
+  font-weight: 700;
+  color: #55507a;
+  margin: 0px 0px 4px 0px;
+}
+.quoteEmptyDesc{
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--qSoft);
+  margin: 0px;
+}
+
+
+
+/* Quote Card Section*/
+
+
+.qCard{
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  column-gap: 16px;
+  align-items: start;
+  padding: 16px 16px 16px 22px;
+  background: #e8e7ea;
+  border: 1px solid var(--qBorder);
+  border-radius: 16px;
+  box-shadow: 0 2px 10px rgba(90, 56, 245, 0.07);
+  transition: 150ms ease-in-out 0ms;
+  --bg-color: #f8f1ff;
+  border-left: 5px solid transparent;
+  background-image: 
+    linear-gradient(var(--bg-color), var(--bg-color)), 
+    linear-gradient(180deg, #3146ff 0%,#6f10ff 30%,#d747ff 100%);
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+}
+.qCardNumber{
+  width: 30px;
+  height: 30px;
+  border-radius: 7px;
+  background: var(--qNumber);
+  color: #fbf9ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 15px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+.qCardBody{
+  min-width: 0;
+}
+.cardChipCont{
+  width: 100%;
+  display: flex;
+  justify-content: left;
+}
+.qCardChip{
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  max-width: 100%;
+  height: 26px;
+  padding: 0px 12px;
+  border-radius: 99px;
+  background: var(--qTint);
+  color: var(--qViolet);
+  font-size: 12px;
+  font-weight: 600;
+}
+.qCardChipIcon{
+  flex: none;
+  width: 14px;
+  height: 14px;
+}
+.qCardChipLabel{
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.qCardTitle{
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin: 8px 0px 4px 0px;
+  overflow-wrap: anywhere;
+  width: 100%;
+  text-align: left;
+}
+.qCardDetails{
+  margin: 0px;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.55;
+  color: var(--qMuted);
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+  width: 100%;
+  text-align: left;
+  transition: height 150ms ease-in-out;
+}
+.qCardDetailsOpen{
+  display: block;
+  -webkit-line-clamp: unset;
+  line-clamp: unset;
+  overflow: hidden;
+}
+.qCardDetailsEmpty{
+  font-style: italic;
+  color: var(--qSoft);
+}
+.qCardToggle{
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 8px 0px 0px -4px;
+  padding: 4px;
+  border: 0px;
+  border-radius: 6px;
+  background: none;
+  color: var(--qViolet);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 150ms ease-in-out 0ms;
+}
+.qCardToggle:hover{
+  text-decoration: underline;
+}
+.qCardChevron{
+  width: 18px;
+  height: 18px;
+  transition: 150ms ease-in-out 0ms;
+}
+.qCardChevronFlipped{
+  transform: rotate(180deg);
+}
+.qCardActions{
+  display: flex;
+  gap: 8px;
+}
+.qCardBtn{
+  width: 38px;
+  height: 38px;
+  border: 0px;
+  border-radius: 10px;
+  background: var(--qTintSoft);
+  color: #4a4570;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 150ms ease-in-out 0ms;
+}
+.qCardBtn:hover{
+  background: #e6dfff;
+  color: var(--qInk);
+}
+.qCardBtnDanger:hover,
+.qCardBtnDanger:focus-visible{
+  background: #fdeaea;
+  color: #b42318;
+}
+
+
+
+/* Quote Contact Form Section */
+
+
+.contactFields{
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.contactField{
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 50px;
+  padding: 0px 14px 0px 10px;
+  background: #fbf9ff;
+  border: 1.5px solid var(--qField);
+  border-radius: 14px;
+  transition: 150ms ease-in-out 0ms;
+}
+.contactField:focus-within{
+  border-color: var(--qPrimary);
+  box-shadow: 0 0 0 3px rgba(90, 56, 245, 0.15);
+}
+.contactFieldError{
+  border-color: var(--qDanger);
+}
+.contactFieldIcon{
+  flex: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  background: var(--qTintSoft);
+  color: var(--qViolet);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 17px;
+}
+.contactField input,
+.contactField textarea{
+  flex: 1;
+  min-width: 0;
+  border: 0px;
+  outline: 0px;
+  background: transparent;
+  color: var(--qInk);
+  font-size: 14px;
+  font-weight: 500;
+}
+.contactField input{
+  height: 46px;
+}
+.contactField input::placeholder{
+  color: var(--qSoft);
+  opacity: 1;
+}
+.contactFieldArea{
+  align-items: flex-start;
+  min-height: 100px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+.contactFieldArea textarea{
+  min-height: 74px;
+  padding: 6px 0px;
+  line-height: 1.5;
+  resize: vertical;
+}
+.contactAreaHint{
+  position: absolute;
+  top: 16px;
+  left: 56px;
+  right: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  pointer-events: none;
+}
+.contactAreaHintMain{
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--qSoft);
+}
+.contactAreaHintSub{
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--qSoft);
+}
+.contactError{
+  margin: -6px 0px 0px 4px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--qDanger);
+}
+
+
+.sendError{
+  margin: 0px;
+  text-align: center;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--qDanger);
+}
+.sendButton{
+  width: 90%;
+  max-width: 500px;
+  height: 45px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  border: 0px;
+  border-radius: 23px;
+  background: linear-gradient(135deg,#4173ff 0%,#8e31ff 60%, #7f01e6 100%);
+  color: #fbf9ff;
+  font-size: 17px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(90, 56, 245, 0.3);
+  transition: 150ms ease-in-out 0ms;
+}
+.sendButton svg{
+  font-size: 20px;
+}
+.sendButton:hover{
+  filter: brightness(0.9);
+  transform: translateY(-1px);
+}
+.sendButton:disabled{
+  opacity: 0.65;
+  cursor: progress;
+  transform: none;
+}
+
+
+
+/* Quote Dialog and Done Section */
+
+
+.quoteDialog{
+  width: min(400px, calc(100% - 32px));
+  padding: 24px;
+  border: 0px;
+  border-radius: 18px;
+  font-family: "Sora", sans-serif;
+  color: #1b1448;
+  box-shadow: 0 12px 40px rgba(27, 20, 72, 0.28);
+}
+.quoteDialog::backdrop{
+  background: rgba(27, 20, 72, 0.45);
+}
+.quoteDialogHead{
+  font-size: 19px;
+  font-weight: 800;
+  margin: 0px 0px 8px 0px;
+}
+.quoteDialogText{
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.5;
+  color: #5a5578;
+  margin: 0px 0px 20px 0px;
+}
+.quoteDialogButtons{
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+.quoteDialogCancel,
+.quoteDialogConfirm{
+  height: 42px;
+  padding: 0px 18px;
+  border-radius: 12px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 150ms ease-in-out 0ms;
+}
+.quoteDialogCancel{
+  background: #fbf9ff;
+  border: 1px solid #e0daf5;
+  color: #4a2bd0;
+}
+.quoteDialogCancel:hover{
+  background: #f1edff;
+}
+.quoteDialogConfirm{
+  background: #c0262d;
+  border: 1px solid #c0262d;
+  color: #fbf9ff;
+}
+.quoteDialogConfirm:hover{
+  background: #a81f25;
+}
+
+/* Request sent */
+.quoteDone{
+  width: 94%;
+  max-width: 480px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 50px 10px;
+}
+.quoteDoneIcon{
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: var(--qTint);
+  color: var(--qViolet);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+  margin-bottom: 16px;
+}
+.quoteDoneHead{
+  font-size: 28px;
+  font-weight: 800;
+  margin: 0px 0px 10px 0px;
+}
+.quoteDoneText{
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.6;
+  color: var(--qMuted);
+  margin: 0px 0px 22px 0px;
+}
+.quoteDoneButtons{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+
+
+/* Screen Sizes */
+
+@media (pointer: coarse){
+  .qCardBtn{
+    width: 44px;
+    height: 44px;
+  }
+  .qCardToggle{
+    padding: 8px 4px;
+  }
+}
+
+/* Under 900px the cards stack and the page scrolls normally */
+@media screen and (max-width:899.98px){
+  .QuoteLister{
+    height: auto;
+    min-height: 100vh;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  .quoteContainer{
+    height: auto;
+    min-height: calc(100vh - 75px);
+    gap: 18px;
+    padding: 22px 0px 14px 0px;
+  }
+  .quoteGrid{
+    flex: none;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto;
+    grid-template-areas:
+      "list"
+      "contact"
+      "send";
+    gap: 10px;
+  }
+  .quoteListCard{
+    min-height: 0;
+  }
+  .quoteItems{
+    overflow: visible;
+    padding: 0px;
+  }
+  .contactCard{
+    overflow: visible;
+  }
+}
+@media screen and (max-width:749.98px){
+  .quoteContainer{
+    margin-top: 50px;
+    min-height: calc(100vh - 70px);
+    padding: 20px 0px 12px 0px;
+  }
+  .quoteHeadLine{
+    font-size: 36px;
+  }
+  .quoteSubLine{
+    font-size: 14px;
+  }
+  .quoteCardTitle,
+  .contactCardTitle{
+    text-align: left;
+  }
+  .quoteCardDesc,
+  .contactCardDesc{
+    text-align: left;
+  }
+  .quoteListCard,
+  .contactCard{
+    padding: 16px;
+    border-radius: 18px;
+  }
+  .quoteHeadButtons{
+    width: 100%;
+    margin-left: 0px;
+  }
+  .quoteAddButton,
+  .quoteClearButton{
+    flex: 1;
+  }
+  .quoteHeadIcon,
+  .contactHeadIcon{
+    width: 46px;
+    height: 46px;
+    font-size: 23px;
+  }
+  .quoteCardTitle,
+  .contactCardTitle{
+    font-size: 18px;
+  }
+  .qCard{
+    column-gap: 12px;
+    padding: 14px 12px 14px 18px;
+  }
+  .qCardNumber{
+    min-width: 46px;
+    height: 46px;
+    font-size: 17px;
+    border-radius: 12px;
+  }
+  .qCardTitle{
+    font-size: 17px;
+  }
+  .sendButton{
+    height: 45px;
+    font-size: 16px;
+  }
+}
+@media screen and (max-width:479.98px){
+  .quoteHeadLine{
+    font-size: 32px;
+  }
+  .quoteSubLine{
+    font-size: 13px;
+  }
+  .quoteEmpty{
+    min-height: 220px;
+  }
+  /* Number, chip and buttons share the first row; the text gets the full width below */
+  .qCardBody{
+    display: contents;
+  }
+  .qCard{
+    row-gap: 6px;
+    align-items: center;
+  }
+  .qCardChip{
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: start;
+  }
+  .qCardNumber{
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .qCardActions{
+    grid-column: 3;
+    grid-row: 1;
+  }
+  .qCardTitle,
+  .qCardDetails,
+  .qCardToggle{
+    grid-column: 1 / -1;
+  }
+  .qCardTitle{
+    margin: 4px 0px 0px 0px;
+  }
+  .qCardToggle{
+    justify-self: start;
+    margin-top: 0px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .QuoteLister *,
+  .QuoteLister *::before,
+  .QuoteLister *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

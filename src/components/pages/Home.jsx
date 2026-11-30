@@ -273,35 +273,35 @@ const handleScroll = () => {
                 <FaPalette style={{ fill: 'url(#icon-gradient-1)' }} className='qualityIconSize'/>
               </div>                
               <p className='txtColor qualityWords'>Creative Design</p>
-              <p className='txtColor qualityWordsDesc'>Ideas made visually compelling.</p>
+              <p className='qualityWordsDesc'>Ideas made visually compelling.</p>
             </div>
             <div className='quality qualityBorder'>
               <div className='qualityIcon'>
                 <FaRegLightbulb style={{ fill: 'url(#icon-gradient-1)' }} className='qualityIconSize'/>
               </div>                
               <p className='txtColor qualityWords'>Functional Excellence</p>
-              <p className='txtColor qualityWordsDesc'>Functionality with Purpose</p>
+              <p className='qualityWordsDesc'>Functionality with Purpose</p>
             </div>
             <div className='quality qualityBorder'>
               <div className='qualityIcon'>
                 <IoRocket style={{ fill: 'url(#icon-gradient-1)' }} className='qualityIconSize'/>
               </div>                
               <p className='txtColor qualityWords'>Strategic Branding</p>
-              <p className='txtColor qualityWordsDesc'>Brands built with purpose.</p>
+              <p className='qualityWordsDesc'>Brands built with purpose.</p>
             </div>
             <div className='quality qualityBorder'>
               <div className='qualityIcon'>
                 <PiHandshakeFill style={{ fill: 'url(#icon-gradient-1)' }} className='qualityIconSizeBig'/>
               </div>                
               <p className='txtColor qualityWords'>Dedicated Support</p>
-              <p className='txtColor qualityWordsDesc'>We're here every step.</p>
+              <p className='qualityWordsDesc'>We're here every step.</p>
             </div>
             <div className='quality'>
               <div className='qualityIcon'>
                 <IoBarChart style={{ fill: 'url(#icon-gradient-1)' }} className='qualityIconSizeSmall'/>
               </div>                
               <p className='txtColor qualityWords'>Measurable Impact</p>
-              <p className='txtColor qualityWordsDesc'>Results that make a difference.</p>
+              <p className='qualityWordsDesc'>Results that make a difference.</p>
             </div>
           </div>
         </Reveal>
@@ -325,7 +325,7 @@ const handleScroll = () => {
                   <FaMagnifyingGlass size={25} color='#8100eb'/>
                 </div>
                 <div className='stepHead txtColor'>Discovery</div>
-                <div className='stepDesc txtColor'>We learn about your business and goals</div>
+                <div className='stepDesc'>We learn about your business and goals</div>
               </div>
               <div className='processArrow'>&#x2192;</div>
               <div className='stepCont'>
@@ -333,7 +333,7 @@ const handleScroll = () => {
                   <FaPuzzlePiece style={{transform:"rotate(270deg)"}} size={25} color='#8100eb'/>
                 </div>
                 <div className='stepHead txtColor'>Strategy</div>
-                <div className='stepDesc txtColor'>We craft a strategy that fits your vision</div>
+                <div className='stepDesc'>We craft a strategy that fits your vision</div>
               </div>
               <div className='processArrow'>&#x2192;</div>
               <div className='stepCont'>
@@ -341,7 +341,7 @@ const handleScroll = () => {
                   <FaPenNib style={{transform:"rotate(270deg)"}} size={25} color='#8100eb'/>
                 </div>
                 <div className='stepHead txtColor'>Creation</div>
-                <div className='stepDesc txtColor'>We bring ideas to life with stunning visuals</div>
+                <div className='stepDesc'>We bring ideas to life with stunning visuals</div>
               </div>
               <div className='processArrow'>&#x2192;</div>
               <div className='stepCont'>
@@ -349,15 +349,15 @@ const handleScroll = () => {
                   <FaCheckCircle size={25} color='#8100eb'/>
                 </div>
                 <div className='stepHead txtColor'>Delivery</div>
-                <div className='stepDesc txtColor'>You get results. On time. Every time</div>
+                <div className='stepDesc'>You get results. On time. Every time</div>
               </div>
             </div>
             <div className='aboutPlugCont'>
               <div className='aboutPlug'>
-                <div className='aboutPlugHead txtColor'>Want to know more about us?</div>
+                <div className='aboutPlugHead txtColor'>Want to know more?</div>
                 <div className='aboutPlugText txtColor'>Discover the story behind the company that works for you</div>
                 <Link to={'/about'} style={linkstyle}>
-                  <button className='aboutPlugButt  homebuttoncolorgrad'>
+                  <button className='aboutPlugButt  '>
                     <div className='plugseeWork'>
                         <div className='plugbtnWords'>Explore Opalcon</div>
                         <div className='plugbtnIcon'>&#x2192;</div>

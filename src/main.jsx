@@ -7,6 +7,7 @@ import { validateData } from "./data/Validate";
 import Categories from "./data/Categories.js";
 import Images from "./data/Images.js";
 import SubServices from "./data/SubServices.js";
+import { QuoteProvider } from './context/QuoteContext.jsx';
 
 
 if (import.meta.env.DEV) validateData(Categories, SubServices, Images);
@@ -15,7 +16,9 @@ const root = createRoot(document.getElementById('root'));
 root.render(
   <StrictMode>
     <Router future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
-      <App />
+      <QuoteProvider>
+        <App />
+      </QuoteProvider>
     </Router>
   </StrictMode>
 );
