@@ -12,22 +12,14 @@
   background:#FAFAFCae;
   border-top-left-radius: 12px;
   border-top-right-radius: 12px;
-}
-.Footer::after {
-  content: "";
-  position: absolute;
-  inset: 0; 
-  pointer-events: none;
-  border-top: 2px solid transparent; 
-  border-top-left-radius: 12px;
-  border-top-right-radius: 12px;
-  background-image: linear-gradient(270deg, #3146ff 0%,#2c5dff 16%,#d67cff 32%,#fd4689 49%,#ff4e51 65%,#ff802b 82%,#ffb71c 100%);
+  --bg-color: #fafafc;
+  border-top: 2px solid transparent;
+  background-image: 
+    linear-gradient(var(--bg-color), var(--bg-color)), 
+    linear-gradient(90deg, #3146ff 0%,#2c5dff 16%,#d67cff 32%,#fd4689 49%,#ff4e51 65%,#ff802b 82%,#ffb71c 100%);
   background-origin: border-box;
-  background-clip: border-box;
-  mask: linear-gradient(#000 0 0) padding-box, linear-gradient(#000 0 0);
-  mask-composite: exclude;
-  -webkit-mask: linear-gradient(#000 0 0) padding-box, linear-gradient(#000 0 0);
-  -webkit-mask-composite: xor;
+  background-clip: padding-box, border-box;
+  box-shadow: 0 6px 16px rgba(90, 56, 245, 0.12);
 }
 .Footerwords{
   padding: 0px 0px;
@@ -37,6 +29,7 @@
   font-family: "Sora", sans-serif;
   font-weight: 400;
   font-size: 10px;
+  line-height: 15px;
 }
 .txtColor{
   color: #191919;

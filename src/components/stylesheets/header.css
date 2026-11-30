@@ -223,30 +223,14 @@
     border-bottom-left-radius: 10px;
     border-bottom-right-radius: 10px;
     box-sizing: border-box; 
-  }
-  .smallTopbar::after { /* to do the gradient border bottom*/
-    content: "";
-    position: absolute;
-    inset: 0; /* Fills the exact dimensions of the parent */
-    pointer-events: none; /* Allows clicks to pass through to elements underneath */
-    
-    /* Creates space only at the bottom */
-    border-bottom: 3px solid transparent; 
-    
-    /* Smoothly round the bottom corners */
-    border-bottom-left-radius: 10px;
-    border-bottom-right-radius: 10px;
-    
-    /* Your linear gradient */
-    background-image: linear-gradient(90deg, #3146ff 0%,#2c5dff 16%,#d67cff 32%,#fd4689 49%,#ff4e51 65%,#ff802b 82%,#ffb71c 100%);
+    --bg-color: #fafafc;
+    border-bottom: 3px solid transparent;
+    background-image: 
+      linear-gradient(var(--bg-color), var(--bg-color)), 
+      linear-gradient(90deg, #3146ff 0%,#2c5dff 16%,#d67cff 32%,#fd4689 49%,#ff4e51 65%,#ff802b 82%,#ffb71c 100%);
     background-origin: border-box;
-    background-clip: border-box;
-    
-    /* Masks out everything EXCEPT the bottom border area of this pseudo-layer */
-    mask: linear-gradient(#000 0 0) padding-box, linear-gradient(#000 0 0);
-    mask-composite: exclude;
-    -webkit-mask: linear-gradient(#000 0 0) padding-box, linear-gradient(#000 0 0);
-    -webkit-mask-composite: xor;
+    background-clip: padding-box, border-box;
+    box-shadow: 0 6px 16px rgba(90, 56, 245, 0.12);
   }
   .smallTopLeft{
     width: auto;

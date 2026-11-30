@@ -10,7 +10,7 @@ body::-webkit-scrollbar {
   overflow-y: hidden;
   background-size:cover;
   background-position: center;
-  background-repeat: no-repeat;
+  background-repeat: no-repeat; 
   scrollbar-width: none;
   -ms-overflow-style: none;
 }
