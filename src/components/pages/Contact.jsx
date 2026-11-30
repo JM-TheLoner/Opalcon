@@ -9,6 +9,13 @@ import { FaEnvelope, FaPaperPlane, FaPhone, FaQuoteLeft } from 'react-icons/fa';
 import { FaLocationDot, FaAngleLeft, FaAngleRight } from 'react-icons/fa6';
 import whatlight from '../../assets/images/whatsapplight.png'
 import defProfPic from '../../assets/images/default_profile.jpg'
+import abstergo from '../../assets/images/abstergo.png'
+import templar from '../../assets/images/templar.png'
+import assassin from '../../assets/images/assassin.png'
+import jedi from '../../assets/images/jedi.png'
+import sith from '../../assets/images/sith.png'
+import bioshock from '../../assets/images/bioshock.png'
+import kingfishers from '../../assets/images/kingfishers.png'
 import insta from '../../assets/images/insta.png'
 import twitter from '../../assets/images/twitter.png'
 import linkedin from '../../assets/images/linkedin.png'
@@ -115,18 +122,18 @@ const Contact = () => {
   }, [reviewPageCount])
   
   const reviews =[
-    {id: 0, key: 1, name: "Ebatamehi Andrew", descriptor: "Email Marketer", profilePic: "", review: "Working with him was a great experience. He understood the requirements and delivered a solution that met our needs."},
-    {id: 1, key: 1, name: "Solomon-Eseh Emmanuel", descriptor: "Entrepreneur", profilePic: "", review: "He was professional, creative, and attentive to detail throughout the project."},
-    {id: 2, key: 1, name: "Olubajo Abednego", descriptor: "Entrepreneur", profilePic: "", review: "He was professional, detail-oriented, and efficient throughout the design process, with great communication and excellent delivery."},
-    {id: 3, key: 1, name: "Abstergo Industries", descriptor: "Tech Company", profilePic: "", review: "He was professional, detail-oriented, and efficient throughout the design process, with great communication and excellent delivery."},
-    {id: 4, key: 2, name: "Ebatamehi Andrew2", descriptor: "Email Marketer", profilePic: "", review: "Working with him was a great experience. He understood the requirements and delivered a solution that met our needs."},
-    {id: 5, key: 2, name: "Solomon-Eseh Emmanuel2", descriptor: "Entrepreneur", profilePic: "", review: "He was professional, creative, and attentive to detail throughout the project."},
-    {id: 6, key: 2, name: "Olubajo Abednego2", descriptor: "Entrepreneur", profilePic: "", review: "He was professional, detail-oriented, and efficient throughout the design process, with great communication and excellent delivery."},
-    {id: 7, key: 2, name: "Abstergo Industries2", descriptor: "Tech Company", profilePic: "", review: "He was professional, detail-oriented, and efficient throughout the design process, with great communication and excellent delivery."},
-    {id: 8, key: 3, name: "Ebatamehi Andrew3", descriptor: "Email Marketer", profilePic: "", review: "Working with him was a great experience. He understood the requirements and delivered a solution that met our needs."},
-    {id: 9, key: 3, name: "Solomon-Eseh Emmanuel3", descriptor: "Entrepreneur", profilePic: "", review: "He was professional, creative, and attentive to detail throughout the project."},
-    {id: 10, key: 3, name: "Olubajo Abednego3", descriptor: "Entrepreneur", profilePic: "", review: "He was professional, detail-oriented, and efficient throughout the design process, with great communication and excellent delivery."},
-    {id: 11, key: 3, name: "Abstergo Industries3", descriptor: "Tech Company", profilePic: "", review: "He was professional, detail-oriented, and efficient throughout the design process, with great communication and excellent delivery."},
+    {id: 0, name: "King Fisher Inc", descriptor: "Tech Company", profilePic: kingfishers, review: "They understood our needs and delivered a clean, professional identity that represents our company well."},
+    {id: 1, name: "Abstergo", descriptor: "Corporate conglomerate", profilePic: abstergo, review: "They created a cohesive brand identity that gives our diverse business portfolio a strong, unified presence"},
+    {id: 2, name: "Olubajo Abednego", descriptor: "Entrepreneur", profilePic: "", review: "They understood my vision and turned it into a distinctive brand with a professional finish."},
+    {id: 3, name: "KnightFall", descriptor: "Galactic Empire", profilePic: sith, review: "They delivered a bold, commanding identity that gives our organisation the presence it deserves"},
+    {id: 4, name: "Ebatamehi Andrew", descriptor: "Email Marketer", profilePic: "", review: "They gave my brand a polished, memorable look that makes my work stand out professionally"},
+    {id: 5, name: "Rapture", descriptor: "Terraformation Group", profilePic: bioshock, review: "They brought our vision together in a distinctive identity that feels ambitious, clear, and consistent"},
+    {id: 6, name: "New Repulic", descriptor: "Jedi Praxium", profilePic: jedi, review: "They created a welcoming, recognisable identity that reflects our values and sense of community."},
+    {id: 7, name: "Solomon-Eseh Emmanuel", descriptor: "Graphic Designer", profilePic: "", review: "The collaboration was smooth, and the final result gave my creative brand a more polished identity"},
+    {id: 8, name: "Templar Knights", descriptor: "Global Shephards", profilePic: templar, review: "They translated our values into a distinctive identity, with impressive attention to detail throughout"},
+    {id: 9, name: "Luke Hanley", descriptor: "Tech Guru", profilePic: "", review: "They understood the brief quickly and delivered a modern identity that feels thoughtful and consistent"},
+    {id: 10, name: "Assassin Brotherhood", descriptor: "Freedom Fighters", profilePic: assassin, review: "They captured our independent spirit in a bold, recognisable identity that communicates our purpose."},
+    {id: 11, name: "Olaitan Oluwaseun", descriptor: "Software Dev", profilePic: "", review: "They delivered a thoughtful, professional identity that brings clarity and consistency to my work."},
   ]
 
   useEffect(()=>{

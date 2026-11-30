@@ -6,7 +6,6 @@ import Footer from '../layout/Footer';
 import Categories from '../../data/Categories'
 import SubServices from '../../data/SubServices'
 import Images from '../../data/Images'
-import OptionGroup from '../services/OptionGroup';
 import { LuChevronLeft, LuChevronRight, LuClock, LuShoppingCart, LuImage, LuTag, LuPlus } from 'react-icons/lu'
 
 const OPTION_LIMIT = 3 // pills shown in an option group before "Show more"

@@ -209,6 +209,7 @@ body::-webkit-scrollbar {
   width: 35px;
   height: 35px;
   border-radius: 35px;
+  background-color: #dbbdff63;
 }
 .profId{
   height: 35px;
