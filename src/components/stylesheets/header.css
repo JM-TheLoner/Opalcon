@@ -372,7 +372,7 @@
   }
   .lightnavbarborder{
     border-bottom: 3px solid transparent; 
-    border-image: linear-gradient(90deg, #3146ff95 0%,#2c5dff95 16%,#d67cff95 32%,#fd468995 49%,#ff4e5195 65%,#ff802b95 82%,#ffb71c95 100%);
+    border-image: linear-gradient(90deg, #3146ff 0%,#2c5dff 16%,#d67cff 32%,#fd4689 49%,#ff4e51 65%,#ff802b 82%,#ffb71c 100%);
     border-image-slice: 1;
   }
   .smallLinklist{
