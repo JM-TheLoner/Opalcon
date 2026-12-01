@@ -17,6 +17,10 @@ import jedi from '../../assets/images/jedi.png'
 import sith from '../../assets/images/sith.png'
 import bioshock from '../../assets/images/bioshock.png'
 import kingfishers from '../../assets/images/kingfishers.png'
+import strategyImage from '../../assets/images/strategyImage.png'
+import impactImage from '../../assets/images/impactImage.png'
+import designImage from '../../assets/images/designImage.png'
+import supportImage from '../../assets/images/supportImage.png'
 import { FaAngleLeft, FaAngleRight, FaMagnifyingGlass } from 'react-icons/fa6';
 import { FaPalette, FaPuzzlePiece, FaCheckCircle, FaPenNib, FaRegLightbulb } from "react-icons/fa";
 import { IoRocket, IoBarChart } from "react-icons/io5";
@@ -41,6 +45,20 @@ const Home = () => {
     {id: 4, src:sith, alt:'sith'},
     {id: 5, src:bioshock, alt:'bioshock'},
     {id: 6, src:kingfishers, alt:'kingfishers'},
+  ]
+
+  const values = [
+    {id: 0, src: designImage, alt: 'Creative Design', title: 'Creative Design', desc: 'We believe great work starts with bold ideas and thoughtful execution. Every design and solution is crafted with attention to detail, originality, and a commitment to standing out.'},
+    {id: 1, src: strategyImage, alt: 'Strategic Branding', title: 'Strategic Branding', desc: 'Creativity works best when guided by purpose. We approach every project with careful thought, understanding your goals and finding effective ways to turn ideas into meaningful results.'},
+    {id: 2, src: supportImage, alt: 'Dedicated Support', title: 'Dedicated Support', desc: "We see every project as a collaboration, not just a transaction. By understanding your needs and working closely with you, we create solutions that deliver lasting value and help you move forward."},
+    {id: 3, src: impactImage, alt: 'Measurable Impact', title: 'Measurable Impact', desc: 'Every solution is designed with clear goals in mind, creating tangible value, improving experiences, and delivering results that contribute to your growth and long-term success.'},
+  ]
+
+  const steps = [
+    {id: 0, Icon: FaMagnifyingGlass, rotate: false, title: 'Discovery', desc: 'Every successful project begins with understanding. We take the time to learn about your vision, goals, audience, and expectations so we can build on the right foundation.'},
+    {id: 1, Icon: FaPuzzlePiece, rotate: true, title: 'Strategy', desc: 'With a clear understanding of your needs, we develop a focused approach for bringing your ideas to life. We identify the right direction, plan the details, and establish what success should look like.'},
+    {id: 2, Icon: FaPenNib, rotate: true, title: 'Creation', desc: 'This is where ideas become reality. We combine creativity, technical expertise, and careful execution to develop solutions that reflect your vision and meet your requirements.'},
+    {id: 3, Icon: FaCheckCircle, rotate: false, title: 'Delivery', desc: 'We bring everything together, review the final work, and ensure it meets the agreed expectations. The result is a carefully finished solution, ready for you to put into action.'},
   ]
 
   const [imageDisplay, setImageDisplay] = useState(0)
@@ -259,112 +277,42 @@ const handleScroll = () => {
         </Reveal>
 
         <Reveal className='HomeLayerTwo'>
-          <div className='qualityStrip'>
-            <svg width="0" height="0" style={{ position: 'absolute' }}>
-              <linearGradient id="icon-gradient-1" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop stopColor="#0400e1" offset="0%" />
-                <stop stopColor="#4231ff" offset="25%" />
-                <stop stopColor="#ba25ff" offset="70%" />
-                <stop stopColor="#5100ba" offset="100%" />
-              </linearGradient>
-            </svg>
-            <div className='quality qualityBorder'>
-              <div className='qualityIcon'>
-                <FaPalette style={{ fill: 'url(#icon-gradient-1)' }} className='qualityIconSize'/>
-              </div>                
-              <p className='txtColor qualityWords'>Creative Design</p>
-              <p className='qualityWordsDesc'>Ideas made visually compelling.</p>
-            </div>
-            <div className='quality qualityBorder'>
-              <div className='qualityIcon'>
-                <FaRegLightbulb style={{ fill: 'url(#icon-gradient-1)' }} className='qualityIconSize'/>
-              </div>                
-              <p className='txtColor qualityWords'>Functional Excellence</p>
-              <p className='qualityWordsDesc'>Functionality with Purpose</p>
-            </div>
-            <div className='quality qualityBorder'>
-              <div className='qualityIcon'>
-                <IoRocket style={{ fill: 'url(#icon-gradient-1)' }} className='qualityIconSize'/>
-              </div>                
-              <p className='txtColor qualityWords'>Strategic Branding</p>
-              <p className='qualityWordsDesc'>Brands built with purpose.</p>
-            </div>
-            <div className='quality qualityBorder'>
-              <div className='qualityIcon'>
-                <PiHandshakeFill style={{ fill: 'url(#icon-gradient-1)' }} className='qualityIconSizeBig'/>
-              </div>                
-              <p className='txtColor qualityWords'>Dedicated Support</p>
-              <p className='qualityWordsDesc'>We're here every step.</p>
-            </div>
-            <div className='quality'>
-              <div className='qualityIcon'>
-                <IoBarChart style={{ fill: 'url(#icon-gradient-1)' }} className='qualityIconSizeSmall'/>
-              </div>                
-              <p className='txtColor qualityWords'>Measurable Impact</p>
-              <p className='qualityWordsDesc'>Results that make a difference.</p>
-            </div>
+          <div className='homeValuesOverline'>
+            <div className='homeValuesDash'></div>
+            <h2 className='homeValuesHeadLine'>Creativity and Excellence</h2>
+            <div className='homeValuesDash'></div>
+          </div> <div className='homeValuesGrid'>
+            {values.map((value) => (
+              <div key={value.id} className='homeValueCard'>
+                <div className='homeValueImgWrap'>
+                  <img src={value.src} className='homeValueImg' alt={value.alt}/>
+                </div>
+                <p className='homeValueTitle txtColor'>{value.title}</p>
+                <p className='homeValueDesc'>{value.desc}</p>
+              </div>
+            ))}
           </div>
         </Reveal>
 
-        <Reveal className='HomeLayerThree'>        
-          <div className='layerThreeTop'>
-            <div className='homeProcessDash'></div>  
-            <div className='LayerThreeHeadLineContainer'>
-              <div className="LayerThreeHeadWrap">
-                <h1 className="LayerThreeHeadLine ">Our Process</h1> 
-              </div>
-            </div>
-            <div className='homeProcessDash_Rev'></div>            
-          </div>
-          <div className='layerThreeBolder txtColor'>How We Bring Brands To Life</div>
-          <div className='layerThreeLighter txtColor'>A thoughtful process, Creative Execution, Meaningful Results</div>
-          <div className='LayerThreeBottom'>
-            <div className='processSteps'>
-              <div className='stepCont'>
-                <div className='stepImg'>
-                  <FaMagnifyingGlass size={25} color='#8100eb'/>
+        <Reveal className='HomeLayerThree'>
+          <div className='processCard'>
+            <p className='processEyebrow'>Our Process</p>
+            <h2 className='processHeadLine txtColor'>How We Bring Brands To Life</h2>
+            <p className='processSubLine'>From understanding your vision to delivering the final result, we make every step purposeful, collaborative, and focused on quality.</p>
+            <div className='processList'>
+              {steps.map((step) => (
+                <div key={step.id} className='processStep'>
+                  <div className='processStepTop'>
+                    <div className='processStepImg'>
+                      <step.Icon className='processStepIcon' style={step.rotate ? {transform: 'rotate(270deg)'} : undefined}/>
+                    </div>
+                    <h3 className='processStepHead txtColor'>{step.title}</h3>
+                  </div>
+                  <div className='processStepText'>
+                    <p className='processStepDesc'>{step.desc}</p>
+                  </div>
                 </div>
-                <div className='stepHead txtColor'>Discovery</div>
-                <div className='stepDesc'>We learn about your business and goals</div>
-              </div>
-              <div className='processArrow'>&#x2192;</div>
-              <div className='stepCont'>
-                <div className='stepImg'>
-                  <FaPuzzlePiece style={{transform:"rotate(270deg)"}} size={25} color='#8100eb'/>
-                </div>
-                <div className='stepHead txtColor'>Strategy</div>
-                <div className='stepDesc'>We craft a strategy that fits your vision</div>
-              </div>
-              <div className='processArrow'>&#x2192;</div>
-              <div className='stepCont'>
-                <div className='stepImg'>
-                  <FaPenNib style={{transform:"rotate(270deg)"}} size={25} color='#8100eb'/>
-                </div>
-                <div className='stepHead txtColor'>Creation</div>
-                <div className='stepDesc'>We bring ideas to life with stunning visuals</div>
-              </div>
-              <div className='processArrow'>&#x2192;</div>
-              <div className='stepCont'>
-                <div className='stepImg'>
-                  <FaCheckCircle size={25} color='#8100eb'/>
-                </div>
-                <div className='stepHead txtColor'>Delivery</div>
-                <div className='stepDesc'>You get results. On time. Every time</div>
-              </div>
-            </div>
-            <div className='aboutPlugCont'>
-              <div className='aboutPlug'>
-                <div className='aboutPlugHead txtColor'>Want to know more?</div>
-                <div className='aboutPlugText txtColor'>Discover the story behind the company that works for you</div>
-                <Link to={'/about'} style={linkstyle}>
-                  <button className='aboutPlugButt  '>
-                    <div className='plugseeWork'>
-                        <div className='plugbtnWords'>Explore Opalcon</div>
-                        <div className='plugbtnIcon'>&#x2192;</div>
-                    </div>                      
-                  </button>
-                </Link>
-              </div>
+              ))}
             </div>
           </div>
         </Reveal>
