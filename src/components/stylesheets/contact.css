@@ -140,6 +140,8 @@ body::-webkit-scrollbar {
   justify-content: space-around;
   padding: 0px 0px 2px 2px;
   column-gap: 15px;
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, black 4%, black 96%, transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0%, black 4%, black 96%, transparent 100%);
   overflow-x: auto; /* Enables horizontal scrolling */
   scroll-behavior: smooth;
   -webkit-overflow-scrolling: touch;   /* Smooth scrolling feel for touchscreens */
